@@ -1,0 +1,50 @@
+assets/styles/globals.css
+  001eebd03fe81cbb 1-43,102-130
+  556dd9d312d56ec8 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.7",
+  "base_commit_sha": "66b6eedbca11ec17ad5898d5d5017614a79a4114",
+  "prompts": {
+    "001eebd03fe81cbb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d3d54-e00f-7793-b888-4cee2edf4545",
+        "model": "gpt-5.4"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 74,
+      "total_deletions": 38,
+      "accepted_lines": 72,
+      "overriden_lines": 0
+    },
+    "309d8c7ff75a159c": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "402438",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 3,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "556dd9d312d56ec8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d3d55-caf3-7222-b3a3-3f4d1093c206",
+        "model": "unknown"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 2,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
