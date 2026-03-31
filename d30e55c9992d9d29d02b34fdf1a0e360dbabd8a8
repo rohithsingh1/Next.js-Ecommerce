@@ -1,0 +1,29 @@
+components/shared/Header/user-menu.tsx
+  ca99488c9432cfa3 1-65
+components/shared/Header/menu.tsx
+  ca99488c9432cfa3 12,26,42
+lib/actions/user.actions.ts
+  ca99488c9432cfa3 3-6,9-20,23-31,39-48,50-51
+components/shared/Header/user-button.tsx
+  ca99488c9432cfa3 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.7",
+  "base_commit_sha": "d30e55c9992d9d29d02b34fdf1a0e360dbabd8a8",
+  "prompts": {
+    "ca99488c9432cfa3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d3dbc-1512-7ad2-b959-7d3aa2e6bf8e",
+        "model": "gpt-5.4"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 127,
+      "total_deletions": 17,
+      "accepted_lines": 126,
+      "overriden_lines": 1
+    }
+  }
+}
